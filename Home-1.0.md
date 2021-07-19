@@ -1,0 +1,3 @@
+ this consumer-centric world, customer experience is key and applies as much to B2B as it does to B2C. The B2B sales cycle is often longer and harder to close than in B2C. As a result, making sure you don’t lose those hard-won customers after winning the deal is vital.
+
+In this blog, we have gathered 4 essential tips that will take your customer’s experience of your onboarding plan from ‘OK’ to ‘truly amazing’. Why have we done this? To help you exceed your customer’s expectations by making their lives easier, as well as increase your sales and customer retention
