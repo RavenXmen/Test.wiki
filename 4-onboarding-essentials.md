@@ -1,0 +1,3 @@
+1. Educate – Explain some of the features or functionality of your product. Encourage best practices and make it easier for customers to get the most from your product or service.
+1. Build trust – Any relationship, even a B2B relationship, is based on trust. Helping customers make full use of their new service or product or service can ease that overwhelming feeling of getting started with something new.
+1. Increase loyalty – Creating a positive customer experience with your brand leads to long-term loyalty and customer advocacy. Happy customers not only purchase more products but will spread the word and attract new business for your organisation.
